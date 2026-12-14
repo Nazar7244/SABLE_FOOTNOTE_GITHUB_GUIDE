@@ -47,12 +47,4 @@
 
 ---
 
-## 3. GitHub-қа дайындық күйі
 
-- **Қазіргі мәртебе:** `c:\youtube_python` ішінде жеке `.git` репозиторийі әлі инициализацияланбаған (`git init` жасалмаған, GitHub-қа жүктелмеген).
-- **Құпия деректер тексерісі:** Код ішінен API кілттер (`AIza*`, `sk-*`, `ghp_*`, `hf_*`) табылмады. Тек `.env.example` үлгілері бар.
-- **`.gitignore` жаңартылды:** `node_modules/`, `.cache/`, `.remotion/`, `build/`, `*.mp4`, `*.wav`, `tools/voice/models/`, `tools/voice/kokoro-runtime/`, `animation-benchmark/_repos/`, `.env*`, `*.key`, `*.pem` толық жабылды.
-- **Көлемді материалдарды сақтау стратегиясы:**
-  - **GitHub (негізгі репо):** тек код, JSON сценарийлер/таймингтер, құжаттар, шағын GLB (<1 МБ, барлығы ~3.5 МБ), кредит кестелері.
-  - **Сыртқы бұлт (Google Drive / Cloudflare R2 / Backblaze B2) немесе GitHub Releases:** дайын `.mp4` рендерлер, `.wav` стемдер мен SFX бумалары (12+ ГБ).
-  - **Қайта жүктелетін кэш (сақтау қажет емес):** `tools/voice/models/` (4.4 ГБ, HuggingFace-тен жүктеледі), `node_modules/`, `.remotion/` (281 МБ), `.cache/` (169 МБ).
