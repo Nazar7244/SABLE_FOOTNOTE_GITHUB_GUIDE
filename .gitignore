@@ -1,0 +1,53 @@
+﻿# Dependencies & package caches
+node_modules/
+.npm-cache/
+.deps/
+.cache/
+.remotion/
+__pycache__/
+*.pyc
+venv/
+.venv/
+dist/
+.vite/
+
+# Local agent/graph caches & IDE state
+graphify-out/
+.kilo/
+.tmp/
+*.tmp
+*.tflite
+
+# Secrets, tokens & credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Build artifacts & heavy rendered media
+build/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.flac
+*.mp3
+*.zip
+
+# Heavy local AI / TTS models & runtimes (~4.5+ GB)
+tools/voice/models/
+tools/voice/kokoro-runtime/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+
+# Cloned third-party benchmark repos & side projects
+animation-benchmark/
+side-projects/
+
+# Keep template folder structure
+!episodes/_template/**/.gitkeep
